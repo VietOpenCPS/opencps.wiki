@@ -1,1 +1,1 @@
-https://github.com/VietOpenCPS/Documentation/wiki
+Xin mời xem thông tin dự án tại địa chỉ mới https://github.com/VietOpenCPS/doc/wiki
